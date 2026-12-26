@@ -1,0 +1,9 @@
+BLINKIT STATISTICAL TEST RESULTS
+
+Test 1: Andheri Evening vs Other Orders
+T-statistic: 47.0830
+P-value: 2.931858089165953e-191
+
+Test 2: Thane vs Powai
+T-statistic: -0.6139
+P-value: 0.539334105480003

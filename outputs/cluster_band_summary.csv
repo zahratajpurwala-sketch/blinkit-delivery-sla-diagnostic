@@ -1,0 +1,25 @@
+cluster,band,total_orders,average_delivery_time,on_time_rate
+Andheri,Evening,472,13.64,8.26
+Koramangala,Evening,484,11.81,30.58
+Whitefield,Lunch,367,10.47,51.5
+Powai,Evening,466,9.49,70.17
+HSR Layout,Evening,458,9.32,72.05
+Thane,Evening,452,9.29,73.01
+Whitefield,Evening,425,9.15,75.53
+HSR Layout,Morning,306,7.76,89.54
+Thane,Morning,338,7.78,89.94
+Thane,Lunch,379,7.9,90.24
+Powai,Afternoon,278,7.73,90.29
+Powai,Lunch,378,7.72,90.48
+Koramangala,Lunch,397,7.89,90.93
+Whitefield,Afternoon,314,7.7,91.08
+HSR Layout,Lunch,374,7.88,91.44
+Whitefield,Morning,341,7.78,91.5
+Thane,Afternoon,280,7.68,91.79
+Andheri,Afternoon,317,7.69,91.8
+HSR Layout,Afternoon,318,7.73,91.82
+Andheri,Morning,297,7.76,91.92
+Andheri,Lunch,377,7.78,92.04
+Powai,Morning,315,7.8,92.06
+Koramangala,Morning,317,7.61,92.43
+Koramangala,Afternoon,284,7.63,92.61
